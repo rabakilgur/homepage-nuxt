@@ -20,6 +20,7 @@ const contactLinks = computed<ContactLink[]>(() =>
 
 <template>
   <div class="dark:bg-neutral-950/75 min-h-screen">
+    <CodeBackground />
     <header>
       <div class="inset-x-0 top-3 gap-3 fixed z-50 mx-auto flex max-w-fit">
         <UTooltip
@@ -129,7 +130,7 @@ const contactLinks = computed<ContactLink[]>(() =>
       />
     </header>
 
-    <main role="main">
+    <main role="main" class="relative">
       <section class="pt-10 relative">
         <div class="inset-0 -bottom-26 pointer-events-none absolute overflow-hidden">
           <div
@@ -483,7 +484,7 @@ const contactLinks = computed<ContactLink[]>(() =>
       </UContainer>
     </main>
 
-    <footer class="py-10 border-default border-t" role="contentinfo">
+    <footer class="py-10 border-default relative border-t" role="contentinfo">
       <UContainer class="text-sm text-muted text-center">
         <p>Copyright {{ currentYear }}</p>
         <p class="mt-1">Made with ♥ by Robin Uhl</p>

@@ -13,10 +13,11 @@ defineProps<{
 </script>
 
 <template>
+  <!-- Opaque, in the color of the page (see its dark layer in pages/index.vue), so the code background doesn't show through. -->
   <UCard
     variant="subtle"
-    class="pr-4 pl-2 card-timeline relative bg-transparent"
-    :class="{ 'bg-neutral-500/3 card-timeline--highlighted': item.highlight }"
+    class="pr-4 pl-2 card-timeline bg-default relative dark:bg-[color-mix(in_srgb,var(--ui-bg),var(--color-neutral-950)_75%)]"
+    :class="{ 'bg-neutral-50 card-timeline--highlighted': item.highlight }"
   >
     <div
       v-if="item.highlight"
