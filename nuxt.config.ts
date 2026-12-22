@@ -117,10 +117,6 @@ export default defineNuxtConfig({
     pageTransition: { name: "page", mode: "out-in" },
     layoutTransition: { name: "layout", mode: "out-in" },
   },
-  routeRules: {
-    // prerender index route by default
-    "/": { prerender: true },
-  },
   build: {
     transpile: ["@vercel/analytics", "@vercel/speed-insights"],
   },
