@@ -2,9 +2,11 @@
 import { Analytics } from "@vercel/analytics/nuxt/runtime";
 import { SpeedInsights } from "@vercel/speed-insights/nuxt/runtime";
 
+const { locale } = useI18n();
+
 useHead({
   title: "Robin Uhl – Homepage",
-  htmlAttrs: { lang: "de" },
+  htmlAttrs: { lang: locale },
   link: [{ rel: "icon", type: "shortcut icon", href: "/favicon/favicon.ico" }],
 });
 </script>
